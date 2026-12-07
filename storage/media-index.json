@@ -93608,5 +93608,593 @@
       "displayName": "Quyen"
     },
     "createdAt": 1796457393673
+  },
+  {
+    "id": "nexora-library/mxcmgug5-f35bc0cd07",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmgug5-f35bc0cd07.jpg",
+    "url": "/media/nexora-library/mxcmgug5-f35bc0cd07.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Flat sketch mẫu gốc",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796608758821
+  },
+  {
+    "id": "nexora-library/mxcmsger-e96be1bd74",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmsger-e96be1bd74.jpg",
+    "url": "/media/nexora-library/mxcmsger-e96be1bd74.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Flat sketch mẫu gốc",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609300500
+  },
+  {
+    "id": "nexora-library/mxcmvund-56e931ec2f",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmvund-56e931ec2f.jpg",
+    "url": "/media/nexora-library/mxcmvund-56e931ec2f.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Viền Cổ Sen Thêu Hạt Trai",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609458922
+  },
+  {
+    "id": "nexora-library/mxcmvwn6-112e4ec5b7",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmvwn6-112e4ec5b7.jpg",
+    "url": "/media/nexora-library/mxcmvwn6-112e4ec5b7.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Trụ Mở Rộng Nhọn Việt",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609461507
+  },
+  {
+    "id": "nexora-library/mxcmvwoh-36fe9d9391",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmvwoh-36fe9d9391.jpg",
+    "url": "/media/nexora-library/mxcmvwoh-36fe9d9391.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Túi Vạt Ẩn Hai Bên Hông",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609461554
+  },
+  {
+    "id": "nexora-library/mxcmvxem-f64050c04d",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmvxem-f64050c04d.jpg",
+    "url": "/media/nexora-library/mxcmvxem-f64050c04d.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Thuyền Viền Sóng Xòe",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609462495
+  },
+  {
+    "id": "nexora-library/mxcmvytn-35c466fd2a",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmvytn-35c466fd2a.jpg",
+    "url": "/media/nexora-library/mxcmvytn-35c466fd2a.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Lệch Xếp Origami",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609464332
+  },
+  {
+    "id": "nexora-library/mxcmvz4f-dd20981586",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmvz4f-dd20981586.jpg",
+    "url": "/media/nexora-library/mxcmvz4f-dd20981586.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Túi Kiểu Origami Thân Trước",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609464720
+  },
+  {
+    "id": "nexora-library/mxcmw1gn-6a50e8c49a",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmw1gn-6a50e8c49a.jpg",
+    "url": "/media/nexora-library/mxcmw1gn-6a50e8c49a.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609467752
+  },
+  {
+    "id": "nexora-library/mxcmw7bk-cd8ee5693e",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmw7bk-cd8ee5693e.jpg",
+    "url": "/media/nexora-library/mxcmw7bk-cd8ee5693e.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609475348
+  },
+  {
+    "id": "nexora-library/mxcmylzh-a09e858fad",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmylzh-a09e858fad.jpg",
+    "url": "/media/nexora-library/mxcmylzh-a09e858fad.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Trụ Xếp Ly Đứng Kiểu Hàn",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609587663
+  },
+  {
+    "id": "nexora-library/mxcmyzxb-03e2a751bd",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmyzxb-03e2a751bd.jpg",
+    "url": "/media/nexora-library/mxcmyzxb-03e2a751bd.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Xẻ Tà Áo Chữ V Lót Voan Che Chân",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609605728
+  },
+  {
+    "id": "nexora-library/mxcmzu4v-85501ec3fa",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmzu4v-85501ec3fa.jpg",
+    "url": "/media/nexora-library/mxcmzu4v-85501ec3fa.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Túi Kiểu Phẳng Nẹp Vàng Eo",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609644880
+  },
+  {
+    "id": "nexora-library/mxcmzudx-ac45e942c3",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmzudx-ac45e942c3.jpg",
+    "url": "/media/nexora-library/mxcmzudx-ac45e942c3.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Thuyền Vuông Nẹp Lụa",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609645206
+  },
+  {
+    "id": "nexora-library/mxcmzyqh-82844c4255",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcmzyqh-82844c4255.jpg",
+    "url": "/media/nexora-library/mxcmzyqh-82844c4255.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Viền Cổ Sen Trắng Đính Ngọc Trai Nhỏ",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609650842
+  },
+  {
+    "id": "nexora-library/mxcn0yjj-e6cd32c4dc",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn0yjj-e6cd32c4dc.jpg",
+    "url": "/media/nexora-library/mxcn0yjj-e6cd32c4dc.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Chữ V Nông Viền Nẹp Kép",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609697248
+  },
+  {
+    "id": "nexora-library/mxcn29g0-494f98602e",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn29g0-494f98602e.jpg",
+    "url": "/media/nexora-library/mxcn29g0-494f98602e.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Cổ Sen Lớp Kép Đứng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609758033
+  },
+  {
+    "id": "nexora-library/mxcn29rc-26611a04c0",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn29rc-26611a04c0.jpg",
+    "url": "/media/nexora-library/mxcn29rc-26611a04c0.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Xếp Ly Ẩn Vai Tròn Mềm",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609758441
+  },
+  {
+    "id": "nexora-library/mxcn2ac5-848678874d",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn2ac5-848678874d.jpg",
+    "url": "/media/nexora-library/mxcn2ac5-848678874d.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Túi Ảo Khóa Cài Tròn Vàng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609759190
+  },
+  {
+    "id": "nexora-library/mxcn2add-1fb9fceee0",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn2add-1fb9fceee0.jpg",
+    "url": "/media/nexora-library/mxcn2add-1fb9fceee0.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Chữ V Nông Gấp Mí Trắng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609759234
+  },
+  {
+    "id": "nexora-library/mxcn2ajr-834f6f3a1f",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn2ajr-834f6f3a1f.jpg",
+    "url": "/media/nexora-library/mxcn2ajr-834f6f3a1f.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Thuyền Viền Trắng Nổi",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609759464
+  },
+  {
+    "id": "nexora-library/mxcn2aqi-83019a1fd3",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn2aqi-83019a1fd3.jpg",
+    "url": "/media/nexora-library/mxcn2aqi-83019a1fd3.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Tròn Cao Viền Đứng Trắng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609759707
+  },
+  {
+    "id": "nexora-library/mxcn6t32-46c6b9712e",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn6t32-46c6b9712e.jpg",
+    "url": "/media/nexora-library/mxcn6t32-46c6b9712e.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Ly kín viền trắng hai bên hông",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609970111
+  },
+  {
+    "id": "nexora-library/mxcn6x1w-c94acf6cba",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn6x1w-c94acf6cba.jpg",
+    "url": "/media/nexora-library/mxcn6x1w-c94acf6cba.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Trụ Xếp Ly Origami",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609975253
+  },
+  {
+    "id": "nexora-library/mxcn6y10-cef089ae8a",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn6y10-cef089ae8a.jpg",
+    "url": "/media/nexora-library/mxcn6y10-cef089ae8a.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Hàng khuy trai asymmetric vai-cổ",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609976517
+  },
+  {
+    "id": "nexora-library/mxcn6y37-a5a448e278",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn6y37-a5a448e278.jpg",
+    "url": "/media/nexora-library/mxcn6y37-a5a448e278.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Thuyền Viền Ngọc Trai",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609976596
+  },
+  {
+    "id": "nexora-library/mxcn6yma-b5493af748",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn6yma-b5493af748.jpg",
+    "url": "/media/nexora-library/mxcn6yma-b5493af748.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Chữ V Nông Viền Gấm",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609977283
+  },
+  {
+    "id": "nexora-library/mxcn6z7l-a5cac6f883",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn6z7l-a5cac6f883.jpg",
+    "url": "/media/nexora-library/mxcn6z7l-a5cac6f883.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Cuff xếp nếp origami 2 lớp",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796609978050
+  },
+  {
+    "id": "nexora-library/mxcn9vxg-7c9dba0b43",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcn9vxg-7c9dba0b43.jpg",
+    "url": "/media/nexora-library/mxcn9vxg-7c9dba0b43.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Viền Nẹp Trắng Hình Học",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610113765
+  },
+  {
+    "id": "nexora-library/mxcna4a8-61efd6198a",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcna4a8-61efd6198a.jpg",
+    "url": "/media/nexora-library/mxcna4a8-61efd6198a.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Chéo Vạt Chồng Bất Đối Xứng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610124593
+  },
+  {
+    "id": "nexora-library/mxcna4ir-d66be9c804",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcna4ir-d66be9c804.jpg",
+    "url": "/media/nexora-library/mxcna4ir-d66be9c804.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Đai Kim Loại Vàng Chữ O Mảnh",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610124899
+  },
+  {
+    "id": "nexora-library/mxcna55o-c2ed66c0db",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcna55o-c2ed66c0db.jpg",
+    "url": "/media/nexora-library/mxcna55o-c2ed66c0db.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Manchette Trắng Cổ Tay Xếp Ly",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610125724
+  },
+  {
+    "id": "nexora-library/mxcna5ee-8af3386d3c",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcna5ee-8af3386d3c.jpg",
+    "url": "/media/nexora-library/mxcna5ee-8af3386d3c.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Trụ Thanh Mảnh Có Cánh Nhọn",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610126038
+  },
+  {
+    "id": "nexora-library/mxcna5mj-7932f0b5a0",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcna5mj-7932f0b5a0.jpg",
+    "url": "/media/nexora-library/mxcna5mj-7932f0b5a0.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Thuyền Rộng Có Nền Trụ Ẩn",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610126331
+  },
+  {
+    "id": "nexora-library/mxcnc02a-6d3391f31d",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcnc02a-6d3391f31d.jpg",
+    "url": "/media/nexora-library/mxcnc02a-6d3391f31d.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Thuyền Viền Nổi Trắng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610212435
+  },
+  {
+    "id": "nexora-library/mxcnc11x-2f6d7cec2e",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcnc11x-2f6d7cec2e.jpg",
+    "url": "/media/nexora-library/mxcnc11x-2f6d7cec2e.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Nẹp Khoen Vàng Ở Thắt Eo",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610213718
+  },
+  {
+    "id": "nexora-library/mxcnc133-c3d9efe324",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcnc133-c3d9efe324.jpg",
+    "url": "/media/nexora-library/mxcnc133-c3d9efe324.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Trụ Xếp Ly Đứng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610213759
+  },
+  {
+    "id": "nexora-library/mxcnc2lz-9a0e09783d",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcnc2lz-9a0e09783d.jpg",
+    "url": "/media/nexora-library/mxcnc2lz-9a0e09783d.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Chữ V Lá Sen Đơn",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610215736
+  },
+  {
+    "id": "nexora-library/mxcnc3rn-badd54c25c",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcnc3rn-badd54c25c.jpg",
+    "url": "/media/nexora-library/mxcnc3rn-badd54c25c.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Túi Giả Ẩn Trên Tùng Váy",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610217236
+  },
+  {
+    "id": "nexora-library/mxcnc4wd-352ff11f61",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcnc4wd-352ff11f61.jpg",
+    "url": "/media/nexora-library/mxcnc4wd-352ff11f61.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Chi tiết đặc trưng: Cổ Sen Thêu Ánh Vàng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610218702
+  },
+  {
+    "id": "nexora-library/mxcnhwts-816268df67",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcnhwts-816268df67.jpg",
+    "url": "/media/nexora-library/mxcnhwts-816268df67.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610488178
+  },
+  {
+    "id": "nexora-library/mxcnicky-a60ef4f991",
+    "folder": "nexora-library",
+    "file": "nexora-library/mxcnicky-a60ef4f991.jpg",
+    "url": "/media/nexora-library/mxcnicky-a60ef4f991.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1796610508595
   }
 ]
