@@ -17,6 +17,7 @@
         "xuongdam",
         "text2img",
         "trend",
+        "rd",
         "bannerAgent",
         "chupBoConcept",
         "lookbook",
@@ -24,6 +25,8 @@
         "albumBanner",
         "promptlib",
         "kenhvideo",
+        "livecontrol",
+        "videosp",
         "postflow",
         "videoai",
         "video",
@@ -350,6 +353,17 @@
       "permissions": [],
       "status": "pending",
       "createdAt": 1795679506704
+    },
+    {
+      "username": "bemineofficial",
+      "displayName": "bemine",
+      "passwordHash": "179e4ac650d0eb78fad816dd3a27e9333257f52671a7aa0f025c77e2ca144fb6",
+      "role": "employee",
+      "permissions": [
+        "livecontrol"
+      ],
+      "status": "active",
+      "createdAt": 1797922171781
     }
   ]
 }
