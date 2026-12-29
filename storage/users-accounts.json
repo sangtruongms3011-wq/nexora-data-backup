@@ -364,6 +364,15 @@
       ],
       "status": "active",
       "createdAt": 1797922171781
+    },
+    {
+      "username": "nhutanh",
+      "displayName": "nnhutanh80",
+      "passwordHash": "a8db3c4044fd971496c0fc97bdae66a2b084d963a87b9ba93a6c310d1881e5bd",
+      "role": "employee",
+      "permissions": [],
+      "status": "pending",
+      "createdAt": 1798468008561
     }
   ]
 }
