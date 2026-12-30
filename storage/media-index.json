@@ -153139,5 +153139,1611 @@
       "tyLe": "1:1",
       "phienBan": "phoi-anh-10"
     }
+  },
+  {
+    "id": "nexora-library/my87pirl-6a5b4dfc04",
+    "folder": "nexora-library",
+    "file": "nexora-library/my87pirl-6a5b4dfc04.jpg",
+    "url": "/media/nexora-library/my87pirl-6a5b4dfc04.jpg",
+    "label": "Visual Try-On",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798518886977
+  },
+  {
+    "id": "nexora-library/my898m1i-43ae8ae3b1",
+    "folder": "nexora-library",
+    "file": "nexora-library/my898m1i-43ae8ae3b1.jpg",
+    "url": "/media/nexora-library/my898m1i-43ae8ae3b1.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ thuyền nếp gấp tay bồng liền",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798521457305
+  },
+  {
+    "id": "nexora-library/my898p4g-aacf396129",
+    "folder": "nexora-library",
+    "file": "nexora-library/my898p4g-aacf396129.jpg",
+    "url": "/media/nexora-library/my898p4g-aacf396129.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ thuyền nếp gấp rộng sát cổ",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798521461297
+  },
+  {
+    "id": "nexora-library/my898zgo-614cfbc483",
+    "folder": "nexora-library",
+    "file": "nexora-library/my898zgo-614cfbc483.jpg",
+    "url": "/media/nexora-library/my898zgo-614cfbc483.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ thuyền nếp gấp hạ thấp sau",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798521474697
+  },
+  {
+    "id": "nexora-library/my8ghhjf-a22d30ef2e",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8ghhjf-a22d30ef2e.jpg",
+    "url": "/media/nexora-library/my8ghhjf-a22d30ef2e.jpg",
+    "label": "Nâng cao: Mẫu mới 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798533628685
+  },
+  {
+    "id": "nexora-library/my8ghjwb-b1aaa1944a",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8ghjwb-b1aaa1944a.jpg",
+    "url": "/media/nexora-library/my8ghjwb-b1aaa1944a.jpg",
+    "label": "Nâng cao: Mẫu mới 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798533631740
+  },
+  {
+    "id": "nexora-library/my8go8n8-accb4cab34",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8go8n8-accb4cab34.jpg",
+    "url": "/media/nexora-library/my8go8n8-accb4cab34.jpg",
+    "label": "Nâng cao: Mẫu mới 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798533943750
+  },
+  {
+    "id": "nexora-library/my8goh4c-6fe5c7707a",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8goh4c-6fe5c7707a.jpg",
+    "url": "/media/nexora-library/my8goh4c-6fe5c7707a.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ bẻ lật chân cổ thấp",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798533954734
+  },
+  {
+    "id": "nexora-library/my8gonlv-c3bd12a220",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gonlv-c3bd12a220.jpg",
+    "url": "/media/nexora-library/my8gonlv-c3bd12a220.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ bẻ lật bản to viền",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798533963140
+  },
+  {
+    "id": "nexora-library/my8gou5m-93e5699559",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gou5m-93e5699559.jpg",
+    "url": "/media/nexora-library/my8gou5m-93e5699559.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ Peter Pan nhỏ viền nơ",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798533971627
+  },
+  {
+    "id": "nexora-library/my8goz27-ad7694388d",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8goz27-ad7694388d.jpg",
+    "url": "/media/nexora-library/my8goz27-ad7694388d.jpg",
+    "label": "Nâng cao: Mẫu mới 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798533977984
+  },
+  {
+    "id": "nexora-library/my8gp2qy-2e4736598d",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gp2qy-2e4736598d.jpg",
+    "url": "/media/nexora-library/my8gp2qy-2e4736598d.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ vuông bo nẹp tay phồng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798533982763
+  },
+  {
+    "id": "nexora-library/my8gq343-1485fc0e15",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gq343-1485fc0e15.jpg",
+    "url": "/media/nexora-library/my8gq343-1485fc0e15.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ lật bản lớn kiểu Peter Pan",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534029892
+  },
+  {
+    "id": "nexora-library/my8gqaq5-6380235940",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gqaq5-6380235940.jpg",
+    "url": "/media/nexora-library/my8gqaq5-6380235940.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ tròn cao nẹp rút nhún",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534039758
+  },
+  {
+    "id": "nexora-library/my8gqp3i-5b01323848",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gqp3i-5b01323848.jpg",
+    "url": "/media/nexora-library/my8gqp3i-5b01323848.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ lật bản nhỏ ôm cổ",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534058384
+  },
+  {
+    "id": "nexora-library/my8grirb-6543bd2245",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8grirb-6543bd2245.jpg",
+    "url": "/media/nexora-library/my8grirb-6543bd2245.jpg",
+    "label": "Xưởng Đầm • Tab 0 • Gợi ý Cổ: Cổ bẻ lật chéo đối xứng",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534096824
+  },
+  {
+    "id": "nexora-library/my8grwkf-9a3c3a3f49",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8grwkf-9a3c3a3f49.jpg",
+    "url": "/media/nexora-library/my8grwkf-9a3c3a3f49.jpg",
+    "label": "Nâng cao: Mẫu mới 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534114720
+  },
+  {
+    "id": "nexora-library/my8gs4ym-85488b91bf",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gs4ym-85488b91bf.jpg",
+    "url": "/media/nexora-library/my8gs4ym-85488b91bf.jpg",
+    "label": "Nâng cao: Mẫu mới 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534125601
+  },
+  {
+    "id": "nexora-library/my8gvlv0-70609bbc46",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gvlv0-70609bbc46.jpg",
+    "url": "/media/nexora-library/my8gvlv0-70609bbc46.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534287471
+  },
+  {
+    "id": "nexora-library/my8gvy4l-564308a597",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gvy4l-564308a597.jpg",
+    "url": "/media/nexora-library/my8gvy4l-564308a597.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534303367
+  },
+  {
+    "id": "nexora-library/my8gxds1-56cb30fb05",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gxds1-56cb30fb05.jpg",
+    "url": "/media/nexora-library/my8gxds1-56cb30fb05.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534370306
+  },
+  {
+    "id": "nexora-library/my8gxfwq-53ca7afcf7",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8gxfwq-53ca7afcf7.jpg",
+    "url": "/media/nexora-library/my8gxfwq-53ca7afcf7.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534373067
+  },
+  {
+    "id": "nexora-library/my8h2py3-293e44e5ed",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8h2py3-293e44e5ed.jpg",
+    "url": "/media/nexora-library/my8h2py3-293e44e5ed.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534619356
+  },
+  {
+    "id": "nexora-library/my8h2s6v-2507e35152",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8h2s6v-2507e35152.jpg",
+    "url": "/media/nexora-library/my8h2s6v-2507e35152.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534622264
+  },
+  {
+    "id": "nexora-library/my8h4u6v-2e24a240a9",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8h4u6v-2e24a240a9.jpg",
+    "url": "/media/nexora-library/my8h4u6v-2e24a240a9.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534718167
+  },
+  {
+    "id": "nexora-library/my8h4vc2-8423d275ea",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8h4vc2-8423d275ea.jpg",
+    "url": "/media/nexora-library/my8h4vc2-8423d275ea.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534719651
+  },
+  {
+    "id": "nexora-library/my8h6bnd-b0399ad1db",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8h6bnd-b0399ad1db.jpg",
+    "url": "/media/nexora-library/my8h6bnd-b0399ad1db.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534787451
+  },
+  {
+    "id": "nexora-library/my8h6ws2-5aeefa65c3",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8h6ws2-5aeefa65c3.jpg",
+    "url": "/media/nexora-library/my8h6ws2-5aeefa65c3.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798534814836
+  },
+  {
+    "id": "nexora-library/my8hbrgs-b7552c15ba",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8hbrgs-b7552c15ba.jpg",
+    "url": "/media/nexora-library/my8hbrgs-b7552c15ba.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798535041229
+  },
+  {
+    "id": "nexora-library/my8hbsw6-bcd7c40bfc",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8hbsw6-bcd7c40bfc.jpg",
+    "url": "/media/nexora-library/my8hbsw6-bcd7c40bfc.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798535043080
+  },
+  {
+    "id": "nexora-library/my8hgtvd-e7da63995f",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8hgtvd-e7da63995f.jpg",
+    "url": "/media/nexora-library/my8hgtvd-e7da63995f.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798535277627
+  },
+  {
+    "id": "nexora-library/my8hgwl4-47d1de3021",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8hgwl4-47d1de3021.jpg",
+    "url": "/media/nexora-library/my8hgwl4-47d1de3021.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798535281145
+  },
+  {
+    "id": "nexora-library/my8hjgos-c4d5f506db",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8hjgos-c4d5f506db.jpg",
+    "url": "/media/nexora-library/my8hjgos-c4d5f506db.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798535400509
+  },
+  {
+    "id": "nexora-library/my8hjndn-b0a91706d8",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8hjndn-b0a91706d8.jpg",
+    "url": "/media/nexora-library/my8hjndn-b0a91706d8.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798535409180
+  },
+  {
+    "id": "nexora-library/my8hx8w4-ef5b569a45",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8hx8w4-ef5b569a45.jpg",
+    "url": "/media/nexora-library/my8hx8w4-ef5b569a45.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798536043589
+  },
+  {
+    "id": "nexora-library/my8hxjmz-733623752a",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8hxjmz-733623752a.jpg",
+    "url": "/media/nexora-library/my8hxjmz-733623752a.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798536057516
+  },
+  {
+    "id": "nexora-library/my8i1uby-e39677629d",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8i1uby-e39677629d.jpg",
+    "url": "/media/nexora-library/my8i1uby-e39677629d.jpg",
+    "label": "Nâng cao: Mẫu mới 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798536257999
+  },
+  {
+    "id": "nexora-library/my8i20sf-fbfe162aea",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8i20sf-fbfe162aea.jpg",
+    "url": "/media/nexora-library/my8i20sf-fbfe162aea.jpg",
+    "label": "Nâng cao: Mẫu mới 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798536266369
+  },
+  {
+    "id": "nexora-library/my8iomrg-2a80794cda",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8iomrg-2a80794cda.jpg",
+    "url": "/media/nexora-library/my8iomrg-2a80794cda.jpg",
+    "label": "Nâng cao: Mẫu mới 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537321277
+  },
+  {
+    "id": "nexora-library/my8iopcq-657c6297da",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8iopcq-657c6297da.jpg",
+    "url": "/media/nexora-library/my8iopcq-657c6297da.jpg",
+    "label": "Nâng cao: Mẫu mới 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537324635
+  },
+  {
+    "id": "nexora-library/my8irge4-6f37d4111c",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8irge4-6f37d4111c.jpg",
+    "url": "/media/nexora-library/my8irge4-6f37d4111c.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537452989
+  },
+  {
+    "id": "nexora-library/my8irh27-b5f978fcaa",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8irh27-b5f978fcaa.jpg",
+    "url": "/media/nexora-library/my8irh27-b5f978fcaa.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537453856
+  },
+  {
+    "id": "nexora-library/my8isic2-cca7158df1",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8isic2-cca7158df1.jpg",
+    "url": "/media/nexora-library/my8isic2-cca7158df1.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537502163
+  },
+  {
+    "id": "nexora-library/my8isqrl-e96e7ceeee",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8isqrl-e96e7ceeee.jpg",
+    "url": "/media/nexora-library/my8isqrl-e96e7ceeee.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537513090
+  },
+  {
+    "id": "nexora-library/my8iwq8c-293805df92",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8iwq8c-293805df92.jpg",
+    "url": "/media/nexora-library/my8iwq8c-293805df92.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537699021
+  },
+  {
+    "id": "nexora-library/my8iy2an-05b6dabc8a",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8iy2an-05b6dabc8a.jpg",
+    "url": "/media/nexora-library/my8iy2an-05b6dabc8a.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537761312
+  },
+  {
+    "id": "nexora-library/my8j2sdv-ca749dab2b",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8j2sdv-ca749dab2b.jpg",
+    "url": "/media/nexora-library/my8j2sdv-ca749dab2b.jpg",
+    "label": "Xưởng Đầm • Tab 9 • Lookbook: Nâng cao: Nhanh 1",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798537981748
+  },
+  {
+    "id": "nexora-library/my8j8uq6-02d12829f3",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8j8uq6-02d12829f3.jpg",
+    "url": "/media/nexora-library/my8j8uq6-02d12829f3.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798538264720
+  },
+  {
+    "id": "nexora-library/my8j8zl1-117d2a4068",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8j8zl1-117d2a4068.jpg",
+    "url": "/media/nexora-library/my8j8zl1-117d2a4068.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798538271014
+  },
+  {
+    "id": "nexora-library/my8j9c85-53969b1f11",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8j9c85-53969b1f11.jpg",
+    "url": "/media/nexora-library/my8j9c85-53969b1f11.jpg",
+    "label": "Xưởng Đầm • Tab 9 • Lookbook: Nâng cao: Nhanh 1",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798538287398
+  },
+  {
+    "id": "nexora-library/my8jg8mo-d81e594dce",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8jg8mo-d81e594dce.jpg",
+    "url": "/media/nexora-library/my8jg8mo-d81e594dce.jpg",
+    "label": "Xưởng Đầm • Tab 9 • Lookbook: Nâng cao: Nhanh 1",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798538609330
+  },
+  {
+    "id": "nexora-library/my8jkebm-c2f2e06f86",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8jkebm-c2f2e06f86.jpg",
+    "url": "/media/nexora-library/my8jkebm-c2f2e06f86.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798538803332
+  },
+  {
+    "id": "nexora-library/my8jkixt-cdc3a51b16",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8jkixt-cdc3a51b16.jpg",
+    "url": "/media/nexora-library/my8jkixt-cdc3a51b16.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798538809314
+  },
+  {
+    "id": "nexora-library/my8jqbdx-9097c86beb",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8jqbdx-9097c86beb.jpg",
+    "url": "/media/nexora-library/my8jqbdx-9097c86beb.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798539079463
+  },
+  {
+    "id": "nexora-library/my8jr2o0-2c57e0d583",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8jr2o0-2c57e0d583.jpg",
+    "url": "/media/nexora-library/my8jr2o0-2c57e0d583.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798539114817
+  },
+  {
+    "id": "nexora-library/my8jvt5k-6bb67ed937",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8jvt5k-6bb67ed937.jpg",
+    "url": "/media/nexora-library/my8jvt5k-6bb67ed937.jpg",
+    "label": "Xưởng Đầm • Tab 9 • Lookbook: Nâng cao: Nhanh 1",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798539335770
+  },
+  {
+    "id": "nexora-library/my8jx5q5-841a824bcd",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8jx5q5-841a824bcd.jpg",
+    "url": "/media/nexora-library/my8jx5q5-841a824bcd.jpg",
+    "label": "Xưởng Đầm • Tab 9 • Lookbook: Nâng cao: Nhanh 1",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798539398718
+  },
+  {
+    "id": "nexora-library/my8jzxw7-6cb9b94aa4",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8jzxw7-6cb9b94aa4.jpg",
+    "url": "/media/nexora-library/my8jzxw7-6cb9b94aa4.jpg",
+    "label": "Xưởng Đầm • Tab 9 • Lookbook: Nâng cao: Nhanh 1",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798539528537
+  },
+  {
+    "id": "nexora-library/my8k1dkw-59c0b051a5",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8k1dkw-59c0b051a5.jpg",
+    "url": "/media/nexora-library/my8k1dkw-59c0b051a5.jpg",
+    "label": "Phối ảnh 2 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798539595520,
+    "phoiAnh": {
+      "me": "mmy82x9no57dc7462",
+      "viec": "vmy8k1dkufc31c483",
+      "stt": 2,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "1k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8ka7ms-14d0e2d564",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8ka7ms-14d0e2d564.jpg",
+    "url": "/media/nexora-library/my8ka7ms-14d0e2d564.jpg",
+    "label": "Xưởng Đầm • Tab 9 • Lookbook: Nâng cao: Nhanh 1",
+    "kind": "xuongdam",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798540007716
+  },
+  {
+    "id": "nexora-library/my8kbdio-fa78d33072",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8kbdio-fa78d33072.jpg",
+    "url": "/media/nexora-library/my8kbdio-fa78d33072.jpg",
+    "label": "Phối ảnh 1 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798540062000,
+    "phoiAnh": {
+      "me": "mmy8k24zhd6fff829",
+      "viec": "vmy8k24zj48c340e7",
+      "stt": 1,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "1k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8kekji-217e4e22f5",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8kekji-217e4e22f5.jpg",
+    "url": "/media/nexora-library/my8kekji-217e4e22f5.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798540211071
+  },
+  {
+    "id": "nexora-library/my8ket4e-3460efb4d4",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8ket4e-3460efb4d4.jpg",
+    "url": "/media/nexora-library/my8ket4e-3460efb4d4.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798540222191
+  },
+  {
+    "id": "nexora-library/my8l6w6h-8264c0ee3f",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8l6w6h-8264c0ee3f.jpg",
+    "url": "/media/nexora-library/my8l6w6h-8264c0ee3f.jpg",
+    "label": "Phối ảnh 2 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798541532521,
+    "phoiAnh": {
+      "me": "mmy8k24zhd6fff829",
+      "viec": "vmy8l5q83b87ae416",
+      "stt": 2,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "1k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8lmvaj-e4b39148cd",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8lmvaj-e4b39148cd.jpg",
+    "url": "/media/nexora-library/my8lmvaj-e4b39148cd.jpg",
+    "label": "Phối ảnh 3 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542277868,
+    "phoiAnh": {
+      "me": "mmy8k24zhd6fff829",
+      "viec": "vmy8lmvah65034dcf",
+      "stt": 3,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "1k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8ln7w3-538a6cc504",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8ln7w3-538a6cc504.jpg",
+    "url": "/media/nexora-library/my8ln7w3-538a6cc504.jpg",
+    "label": "Phối ảnh 4 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542294195,
+    "phoiAnh": {
+      "me": "mmy8k24zhd6fff829",
+      "viec": "vmy8ln7w287201fae",
+      "stt": 4,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "1k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8lqdbs-4fa6f86f49",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8lqdbs-4fa6f86f49.jpg",
+    "url": "/media/nexora-library/my8lqdbs-4fa6f86f49.jpg",
+    "label": "Phối ảnh 1 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542441215,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy8lnhohc69defde",
+      "stt": 1,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8lstfe-66d4691fb4",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8lstfe-66d4691fb4.jpg",
+    "url": "/media/nexora-library/my8lstfe-66d4691fb4.jpg",
+    "label": "Phối ảnh 2 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542555387,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy8lnhoh937b426d",
+      "stt": 2,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8ltrzo-f96ac54b34",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8ltrzo-f96ac54b34.jpg",
+    "url": "/media/nexora-library/my8ltrzo-f96ac54b34.jpg",
+    "label": "Phối ảnh 3 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542600192,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy8lnhohc908d83e",
+      "stt": 3,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8lvqov-732a75ab2d",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8lvqov-732a75ab2d.jpg",
+    "url": "/media/nexora-library/my8lvqov-732a75ab2d.jpg",
+    "label": "Phối ảnh 4 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542691822,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy8lnhohfee111bc",
+      "stt": 4,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8lxvoq-bac3adc54e",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8lxvoq-bac3adc54e.jpg",
+    "url": "/media/nexora-library/my8lxvoq-bac3adc54e.jpg",
+    "label": "Phối ảnh 5 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542791604,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy8lnhohfa82471d",
+      "stt": 5,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8lzgry-7e22de48c4",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8lzgry-7e22de48c4.jpg",
+    "url": "/media/nexora-library/my8lzgry-7e22de48c4.jpg",
+    "label": "Phối ảnh 6 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542865592,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy8lnhoh4770d042",
+      "stt": 6,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my8m1r2a-8f1f515fc1",
+    "folder": "nexora-library",
+    "file": "nexora-library/my8m1r2a-8f1f515fc1.jpg",
+    "url": "/media/nexora-library/my8m1r2a-8f1f515fc1.jpg",
+    "label": "Phối ảnh 7 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798542972235,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy8lnhoi8f66413c",
+      "stt": 7,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my9h20sk-6f77a25129",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9h20sk-6f77a25129.jpg",
+    "url": "/media/nexora-library/my9h20sk-6f77a25129.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595052933
+  },
+  {
+    "id": "nexora-library/my9h2191-ea5b64e9ce",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9h2191-ea5b64e9ce.jpg",
+    "url": "/media/nexora-library/my9h2191-ea5b64e9ce.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595053526
+  },
+  {
+    "id": "nexora-library/my9h5b2v-a405390f82",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9h5b2v-a405390f82.jpg",
+    "url": "/media/nexora-library/my9h5b2v-a405390f82.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595206233
+  },
+  {
+    "id": "nexora-library/my9h5fbl-023bd121bc",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9h5fbl-023bd121bc.jpg",
+    "url": "/media/nexora-library/my9h5fbl-023bd121bc.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595211730
+  },
+  {
+    "id": "nexora-library/my9h6o2w-1ddda81db6",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9h6o2w-1ddda81db6.jpg",
+    "url": "/media/nexora-library/my9h6o2w-1ddda81db6.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595269737
+  },
+  {
+    "id": "nexora-library/my9h6ohf-5bb979f115",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9h6ohf-5bb979f115.jpg",
+    "url": "/media/nexora-library/my9h6ohf-5bb979f115.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595270260
+  },
+  {
+    "id": "nexora-library/my9hfpdh-a9522c2d6e",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hfpdh-a9522c2d6e.jpg",
+    "url": "/media/nexora-library/my9hfpdh-a9522c2d6e.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595691317
+  },
+  {
+    "id": "nexora-library/my9hfwvd-0c7bf54e7a",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hfwvd-0c7bf54e7a.jpg",
+    "url": "/media/nexora-library/my9hfwvd-0c7bf54e7a.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595701034
+  },
+  {
+    "id": "nexora-library/my9hgtr2-0c24431d74",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hgtr2-0c24431d74.jpg",
+    "url": "/media/nexora-library/my9hgtr2-0c24431d74.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595743648
+  },
+  {
+    "id": "nexora-library/my9hguc9-22913d131f",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hguc9-22913d131f.jpg",
+    "url": "/media/nexora-library/my9hguc9-22913d131f.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595744411
+  },
+  {
+    "id": "nexora-library/my9hike8-e77d4deb90",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hike8-e77d4deb90.jpg",
+    "url": "/media/nexora-library/my9hike8-e77d4deb90.jpg",
+    "label": "Nâng cao: Đen",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595824832
+  },
+  {
+    "id": "nexora-library/my9hj59z-ba10494598",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hj59z-ba10494598.jpg",
+    "url": "/media/nexora-library/my9hj59z-ba10494598.jpg",
+    "label": "Nâng cao: Nâu sữa",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595851896
+  },
+  {
+    "id": "nexora-library/my9hkb4b-8d5a5f988b",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hkb4b-8d5a5f988b.jpg",
+    "url": "/media/nexora-library/my9hkb4b-8d5a5f988b.jpg",
+    "label": "Nâng cao: Nâu sữa",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595906123
+  },
+  {
+    "id": "nexora-library/my9hkfyw-0bdc35fc86",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hkfyw-0bdc35fc86.jpg",
+    "url": "/media/nexora-library/my9hkfyw-0bdc35fc86.jpg",
+    "label": "Nâng cao: Đen",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595912409
+  },
+  {
+    "id": "nexora-library/my9hm0v3-bd76dd7d23",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hm0v3-bd76dd7d23.jpg",
+    "url": "/media/nexora-library/my9hm0v3-bd76dd7d23.jpg",
+    "label": "Nâng cao: Nâu sữa",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798595986145
+  },
+  {
+    "id": "nexora-library/my9ho9f0-470dda7c91",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9ho9f0-470dda7c91.jpg",
+    "url": "/media/nexora-library/my9ho9f0-470dda7c91.jpg",
+    "label": "Nâng cao: Nâu sữa",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798596090541
+  },
+  {
+    "id": "nexora-library/my9hvegi-033e3ce8a7",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hvegi-033e3ce8a7.jpg",
+    "url": "/media/nexora-library/my9hvegi-033e3ce8a7.jpg",
+    "label": "Nâng cao: Nhanh 1",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798596423667
+  },
+  {
+    "id": "nexora-library/my9hwaur-16e1eccb01",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9hwaur-16e1eccb01.jpg",
+    "url": "/media/nexora-library/my9hwaur-16e1eccb01.jpg",
+    "label": "Nâng cao: Nhanh 2",
+    "kind": "advanced",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "myquyen",
+      "displayName": "Quyen"
+    },
+    "createdAt": 1798596465652
+  },
+  {
+    "id": "nexora-library/my9idp6r-1c3d86164c",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9idp6r-1c3d86164c.jpg",
+    "url": "/media/nexora-library/my9idp6r-1c3d86164c.jpg",
+    "label": "Phối ảnh 9 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798597277380,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy9idp6q7b6160fc",
+      "stt": 9,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my9iez0e-70ab83c9cc",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9iez0e-70ab83c9cc.jpg",
+    "url": "/media/nexora-library/my9iez0e-70ab83c9cc.jpg",
+    "label": "Phối ảnh 13 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798597336768,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy9iez0e3af45fdd",
+      "stt": 13,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my9ift6z-05323ec837",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9ift6z-05323ec837.jpg",
+    "url": "/media/nexora-library/my9ift6z-05323ec837.jpg",
+    "label": "Phối ảnh 14 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798597375885,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy9ift6za5bb922b",
+      "stt": 14,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my9igdfs-bbeb388260",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9igdfs-bbeb388260.jpg",
+    "url": "/media/nexora-library/my9igdfs-bbeb388260.jpg",
+    "label": "Phối ảnh 8 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798597402121,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy9icmy2ec7155b4",
+      "stt": 8,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my9iguj1-6ee47e78fd",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9iguj1-6ee47e78fd.jpg",
+    "url": "/media/nexora-library/my9iguj1-6ee47e78fd.jpg",
+    "label": "Phối ảnh 10 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798597424274,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy9idy1v8de8d607",
+      "stt": 10,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my9ikj2g-8b48c67b87",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9ikj2g-8b48c67b87.jpg",
+    "url": "/media/nexora-library/my9ikj2g-8b48c67b87.jpg",
+    "label": "Phối ảnh 11 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798597596055,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy9ie99kc8647317",
+      "stt": 11,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my9im5et-f2ca1b7753",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9im5et-f2ca1b7753.jpg",
+    "url": "/media/nexora-library/my9im5et-f2ca1b7753.jpg",
+    "label": "Phối ảnh 12 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798597671659,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy9ien8bb5bb6e3a",
+      "stt": 12,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
+  },
+  {
+    "id": "nexora-library/my9in82y-980010e154",
+    "folder": "nexora-library",
+    "file": "nexora-library/my9in82y-980010e154.jpg",
+    "url": "/media/nexora-library/my9in82y-980010e154.jpg",
+    "label": "Phối ảnh 15 · B966XANH",
+    "kind": "tryon",
+    "resourceType": "image",
+    "createdBy": {
+      "username": "sangtruong",
+      "displayName": "Sang Truong"
+    },
+    "createdAt": 1798597721777,
+    "phoiAnh": {
+      "me": "mmy8lnhogd51cc76f",
+      "viec": "vmy9ig0yr21469bfb",
+      "stt": 15,
+      "sku": "B966XANH",
+      "nha": "plenx",
+      "model": "nano-banana-pro",
+      "net": "4k",
+      "tyLe": "1:1",
+      "phienBan": "phoi-anh-11"
+    }
   }
 ]
